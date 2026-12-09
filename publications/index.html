@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publications | Guild Atelier</title>
+<meta name="description" content="Preventative Systems Architecture by John M. Hartman. Explore operational systems analysis and preventative systems design.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/homepage.css">
+</head>
+<body class="ga-page">
+
+<header class="ga-header">
+  <div class="ga-header-inner">
+    <a href="../" class="ga-brand">
+      <img src="../images/guild-rings-mark.png" alt="Guild Atelier" class="ga-mark">
+      <span class="ga-brand-name">Guild Atelier</span>
+    </a>
+    <nav class="ga-nav">
+      <div class="ga-nav-links">
+        <a href="../cross-cultural-executive-consulting/">Cross-Cultural Consulting</a>
+        <a href="../hospitality/">Hospitality</a>
+        <a href="../communication-education/">Communication &amp; Education</a>
+        <a href="../notes/">Insights</a>
+        <a href="../about/">About</a>
+      </div>
+      <a href="../operating-friction-review/" class="ga-nav-cta">Operating Friction Review</a>
+      <button id="lang-toggle" class="ga-lang-toggle" aria-label="Switch language">
+        <span class="ga-lang-option ga-lang-en">EN</span>
+        <span class="ga-lang-divider">/</span>
+        <span class="ga-lang-option ga-lang-vi">VI</span>
+      </button>
+      <button type="button" class="ga-menu-toggle" id="ga-menu-toggle" aria-expanded="false" aria-controls="ga-mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+  <div id="ga-mobile-nav" class="ga-mobile-nav" hidden>
+    <a href="../cross-cultural-executive-consulting/">Cross-Cultural Consulting</a>
+    <a href="../hospitality/">Hospitality</a>
+    <a href="../communication-education/">Communication &amp; Education</a>
+    <a href="../notes/">Insights</a>
+    <a href="../about/">About</a>
+    <a href="../operating-friction-review/" class="ga-btn">Explore the Review</a>
+  </div>
+</header>
+
+<main><section class="ga-hero"><div class="ga-hero-inner"><p class="ga-eyebrow">Publications · First Edition · December 2026</p><h1 style="font-size:clamp(2.5rem,5vw,4rem)">Preventative Systems Architecture</h1><h2 style="margin-top:1rem">Why Well-Run Organizations Still Fail</h2><div class="ga-hero-body"><p>John M. Hartman, Founder of Guild Atelier</p><p>Why do competent people, working in apparently well-run organizations, still produce preventable failures?</p><p>Drawing on decades of practical experience, this book introduces two complementary frameworks for understanding organizational performance and preventing avoidable failures.</p><p class="ga-hero-thesis">Before attempting to improve a system, understand it.</p></div><div class="ga-hero-ctas"><a class="ga-btn" href="https://www.amazon.com/dp/B0HV71YWJH">Buy the paperback on Amazon</a></div></div></section><section class="ga-background"><div class="ga-container"><div class="ga-background-inner"><p class="ga-eyebrow">The Frameworks</p><h2>Understanding the work. Designing better conditions.</h2><p><strong>Operational Systems Analysis (OSA):</strong> Understanding how organizations actually function.</p><p><strong>Preventative Systems Architecture (PSA):</strong> Designing conditions that support reliable performance and prevent avoidable failures.</p><p>Across twenty chapters, diagrams, practical examples and diagnostic worksheets, the book examines information loss, operational friction, workarounds, organizational drift and intelligent intervention.</p><a class="ga-link" href="../operating-friction-review/">Explore the Operating Friction Review</a></div></div></section></main>
+<footer class="ga-footer">
+  <img src="../images/guild-rings-mark.png" alt="Guild Atelier" class="ga-mark">
+  <p class="ga-footer-tagline">Guild Atelier — Crafted Communication</p>
+  <nav class="ga-footer-nav">
+    <a href="../cross-cultural-executive-consulting/">Cross-Cultural Consulting</a>
+    <a href="../hospitality/">Hospitality</a>
+    <a href="../#communication">Communication &amp; Education</a>
+    <a href="../notes/">Insights</a>
+    <a href="../about/">About</a>
+    <a href="../#contact">Contact</a>
+  </nav>
+  <p class="ga-footer-email"><a href="mailto:hello@guild-atelier.com">hello@guild-atelier.com</a></p>
+</footer>
+
+<script src="../js/lang-toggle.js"></script>
+<script>
+// Homepage-only mobile nav toggle. Scoped here rather than in a shared
+// file since it controls markup that exists only on this page.
+(function () {
+  var toggle = document.getElementById('ga-menu-toggle');
+  var panel = document.getElementById('ga-mobile-nav');
+  if (!toggle || !panel) return;
+
+  function closeMenu() {
+    panel.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  function openMenu() {
+    panel.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  toggle.addEventListener('click', function () {
+    var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    if (isOpen) { closeMenu(); } else { openMenu(); }
+  });
+
+  panel.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') closeMenu();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+})();
+</script>
+</body>
+</html>
