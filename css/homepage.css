@@ -747,3 +747,13 @@ html[data-current-lang="vi"] .ga-lang-vi { color: var(--umber); }
   .ga-brand-name { display: none; }
   .ga-comm-links { flex-direction: column; gap: var(--sp-2); }
 }
+
+/* Accommodate Speaking & Keynotes in the shared navigation. */
+.ga-header-inner { max-width:1440px; padding-inline:clamp(1.25rem,2vw,2rem); gap:1rem; }
+.ga-nav { gap:1rem; }
+.ga-nav-links { gap:clamp(.75rem,1.1vw,1.25rem); }
+.ga-nav-links a { white-space:nowrap; }
+@media (max-width:1180px) {
+  .ga-header .ga-nav-links, .ga-header .ga-nav-cta { display:none; }
+  .ga-header .ga-menu-toggle { display:flex; }
+}

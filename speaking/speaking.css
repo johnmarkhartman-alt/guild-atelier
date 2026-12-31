@@ -1,0 +1,65 @@
+/* Guild Atelier — speaking and keynotes. Page-specific styles. */
+.ga-speaking-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-inline: clamp(1.25rem,4vw,3rem);
+}
+.ga-speaking-hero { padding: clamp(3.25rem,7vw,6.5rem) 0; }
+.ga-speaking-hero-grid { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:clamp(2.25rem,6.5vw,5rem); align-items:center; }
+.ga-speaking .ga-eyebrow { font-size:.86rem; letter-spacing:.14em; color:var(--umber); }
+.ga-speaking h1 { font-size:clamp(2.75rem,5.2vw,4.8rem); letter-spacing:-.024em; line-height:1.06; }
+.ga-speaking h2 { font-size:clamp(2.1rem,4vw,3.3rem); letter-spacing:-.012em; line-height:1.12; }
+.ga-speaking h3 { font-size:clamp(1.45rem,2.4vw,2rem); line-height:1.2; }
+.ga-speaking .ga-speaking-name { margin-top:1.65rem; font-family:var(--font-serif); font-weight:600; font-size:clamp(1.6rem,3vw,2.25rem); line-height:1.2; color:var(--umber); }
+.ga-speaking-role { font-size:.93rem; color:var(--ink-soft); margin-top:.25rem; }
+.ga-speaking-intro { margin:1.1rem 0 0; font-size:1.05rem; max-width:43rem; color:var(--ink-soft); }
+.ga-speaking-actions { display:flex; flex-wrap:wrap; align-items:center; gap:1.25rem 1.5rem; margin-top:1.65rem; }
+.ga-speaking .ga-speaking-primary { background:var(--umber); color:var(--ivory); }
+.ga-speaking .ga-speaking-primary:hover { background:var(--umber-deep); }
+.ga-speaking .ga-speaking-availability { font-size:.88rem; color:var(--ink-soft); margin-top:1.2rem; }
+.ga-speaking-portrait { width:100%; max-width:420px; justify-self:end; }
+.ga-speaking-portrait img { width:100%; height:auto; aspect-ratio:1; object-fit:cover; object-position:center; border:1px solid var(--umber-line-strong); }
+.ga-speaking-portrait figcaption { margin-top:.65rem; color:var(--ink-soft); font-size:.875rem; }
+.ga-speaking-keynote { background:var(--umber); padding:clamp(3rem,6vw,5.5rem) 0; color:var(--cream); }
+.ga-speaking-keynote-grid { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:clamp(2.25rem,6vw,5.5rem); align-items:start; }
+.ga-speaking-keynote .ga-eyebrow { color:var(--gold-on-umber); }
+.ga-speaking-keynote h2,.ga-speaking-keynote h3 { color:var(--cream); }
+.ga-speaking-subtitle { color:var(--gold-on-umber); font-family:var(--font-serif); font-size:clamp(1.35rem,2.5vw,1.75rem); font-style:italic; line-height:1.3; margin: .8rem 0 1.25rem; }
+.ga-speaking-keynote p:not(.ga-eyebrow):not(.ga-speaking-subtitle) { color:var(--cream-soft); }
+.ga-speaking-keynote .ga-link { margin-top:1.25rem; }
+.ga-speaking-takeaways { border-top:1px solid var(--gold-on-umber); padding-top:1.25rem; }
+.ga-speaking-takeaways ul { list-style:none; margin-top:1rem; }
+.ga-speaking-takeaways li { position:relative; padding:.8rem 0 .8rem 1.25rem; border-bottom:1px solid rgba(244,235,218,.18); }
+.ga-speaking-takeaways li::before { content:""; position:absolute; top:1.45rem; left:0; width:6px; height:6px; background:var(--gold-on-umber); border-radius:50%; }
+.ga-speaking-section { padding-block:clamp(3rem,6vw,5rem); }
+.ga-speaking-topic-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 clamp(2rem,5vw,4rem); margin-top:1.5rem; }
+.ga-speaking-topic-grid article { border-top:1px solid var(--umber-line); padding:1.5rem 0 1.75rem; }
+.ga-speaking-topic-grid p { margin-top:.6rem; color:var(--ink-soft); }
+.ga-speaking-formats { background:var(--ivory-deep); padding:clamp(2.75rem,5vw,4rem) 0; }
+.ga-speaking-format-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:start; }
+.ga-speaking-format-grid p { margin-top:1rem; color:var(--ink-soft); }
+.ga-speaking-format-grid ul { list-style:none; border-top:1px solid var(--umber-line); }
+.ga-speaking-format-grid li { padding:.7rem 0; border-bottom:1px solid var(--umber-line); color:var(--ink); }
+.ga-speaking-bio { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); align-items:center; gap:clamp(2rem,5vw,4rem); }
+.ga-speaking-bio p { margin-top:1rem; color:var(--ink-soft); }
+.ga-speaking-bio div > .ga-link { margin-top:1rem; }
+.ga-speaking-bio p .ga-link { display:inline; font-size:inherit; font-weight:400; }
+.ga-speaking-books { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:1rem; }
+.ga-speaking-books img { width:100%; height:auto; box-shadow:0 8px 24px rgba(36,30,24,.15); }
+.ga-speaking-contact { background:var(--umber-deep); padding:clamp(3rem,6vw,5rem) 0; color:var(--cream); }
+.ga-speaking-contact h2 { color:var(--cream); }
+.ga-speaking-contact p { color:var(--cream-soft); max-width:680px; margin-top:1rem; }
+.ga-speaking-contact .ga-speaking-email { margin-top:1.5rem; font-size:.95rem; }
+.ga-speaking-email a { text-decoration:underline; text-underline-offset:3px; }
+.ga-speaking-contact .ga-btn--solid { color:var(--umber-deep); }
+@media(max-width:760px) {
+  .ga-speaking-hero-grid,.ga-speaking-keynote-grid,.ga-speaking-format-grid,.ga-speaking-bio { grid-template-columns:minmax(0,1fr); }
+  .ga-speaking-portrait { justify-self:start; max-width:340px; }
+  .ga-speaking-topic-grid { grid-template-columns:1fr; }
+  .ga-speaking-books { max-width:390px; }
+  .ga-speaking .ga-speaking-actions { align-items:flex-start; flex-direction:column; gap:1rem; }
+}
+@media(max-width:400px) {
+  .ga-speaking h1 { font-size:clamp(2.25rem,10vw,2.75rem); }
+  .ga-speaking .ga-btn { width:100%; text-align:center; }
+}

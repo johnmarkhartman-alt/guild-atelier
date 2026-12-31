@@ -154,6 +154,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
         <a href="../../hospitality/">Hospitality</a>
         <a href="../../communication-education/">Communication &amp; Education</a>
         <a href="../" class="ga-nav-current" aria-current="page">Insights</a>
+        <a href="../../speaking/">Speaking &amp; Keynotes</a>
         <a href="../../#background">About</a>
       </div>
       <a href="../../#contact" class="ga-nav-cta">Start a Conversation</a>
@@ -172,6 +173,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
     <a href="../../hospitality/">Hospitality</a>
     <a href="../../communication-education/">Communication &amp; Education</a>
     <a href="../" class="ga-nav-current" aria-current="page">Insights</a>
+    <a href="../../speaking/">Speaking &amp; Keynotes</a>
     <a href="../../#background">About</a>
     <a href="../../#contact" class="ga-btn">Start a Conversation</a>
   </div>
@@ -203,6 +205,7 @@ POST_TEMPLATE = """<!DOCTYPE html>
     <a href="../../hospitality/">Hospitality</a>
     <a href="../../communication-education/">Communication &amp; Education</a>
     <a href="../">Insights</a>
+    <a href="../../speaking/">Speaking &amp; Keynotes</a>
     <a href="../../#background">About</a>
     <a href="../../#contact">Contact</a>
   </nav>
@@ -290,6 +293,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
         <a href="../hospitality/">Hospitality</a>
         <a href="../communication-education/">Communication &amp; Education</a>
         <a href="./" class="ga-nav-current" aria-current="page">Insights</a>
+        <a href="../speaking/">Speaking &amp; Keynotes</a>
         <a href="../#background">About</a>
       </div>
       <a href="../#contact" class="ga-nav-cta">Start a Conversation</a>
@@ -308,6 +312,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     <a href="../hospitality/">Hospitality</a>
     <a href="../communication-education/">Communication &amp; Education</a>
     <a href="./" class="ga-nav-current" aria-current="page">Insights</a>
+    <a href="../speaking/">Speaking &amp; Keynotes</a>
     <a href="../#background">About</a>
     <a href="../#contact" class="ga-btn">Start a Conversation</a>
   </div>
@@ -370,6 +375,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
     <a href="../hospitality/">Hospitality</a>
     <a href="../communication-education/">Communication &amp; Education</a>
     <a href="./">Insights</a>
+    <a href="../speaking/">Speaking &amp; Keynotes</a>
     <a href="../#background">About</a>
     <a href="#contact">Contact</a>
   </nav>
